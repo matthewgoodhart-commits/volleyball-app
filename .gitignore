@@ -1,0 +1,15 @@
+# Node/Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# iOS/Android
+ios/Pods/
+android/.gradle/
+android/app/build/
+*.keystore
+
+# Misc
+.env*
+.DS_Store

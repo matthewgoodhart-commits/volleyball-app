@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "volleyball-app",
+    "slug": "volleyball-app",
+    "owner": "goodfrom1983",
+    "scheme": "volleyballapp",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.goodfrom1983.volleyball",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSPhotoLibraryUsageDescription": "We use your photo for your profile in games and brackets.",
+        "NSCameraUsageDescription": "We use the camera if you take a new profile picture.",
+        "NSPhotoLibraryAddUsageDescription": "We may save images you choose or edit."
+      }
+    },
+    "android": {
+      "package": "com.goodfrom1983.volleyball",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      ["expo-image-picker", {
+        "photosPermission": "Allow volleyball-app to access photos to set your profile picture."
+      }],
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d51554db-3244-440a-9764-5d907567df8b"
+      }
+    }
+  }
+}
